@@ -1,0 +1,26 @@
+
+project:
+  type: website
+
+website:
+  title: "Виды косметики"
+  navbar:
+    left:
+      - text: "Главная"
+        href: index.qmd
+      - text: "Выбор косметики"
+        href: vybor.qmd
+
+format:
+  html:
+    theme: minty
+    toc: true
+    code-fold: show
+    code-summary: "Показать/скрыть код"
+    embed-resources: true
+    df-print: paged
+
+execute:
+  echo: true
+  warning: false
+  message: false
